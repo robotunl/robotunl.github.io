@@ -17,6 +17,9 @@ fi
 
 cd robotunl.github.io-deploy
 
+# 避免把私人邮箱写进 Git 提交记录
+git config user.email "81059303+robotunl@users.noreply.github.com"
+
 # 把桌面项目的新内容同步进来，同时保留 .git
 rsync -a --delete --exclude='.git' ../YuyangWang-Website/ ./
 
